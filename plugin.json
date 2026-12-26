@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "jaredzhong.imefix",
+	"version": "0.1.0",
+	"title": "IME Enter Fix",
+	"description": "Stops the Enter that confirms an input method's candidate from being treated as Send in the composer."
+}
